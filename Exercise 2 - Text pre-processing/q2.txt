@@ -1,0 +1,13 @@
+1. Do the following without using any NLTK library
+    a. Define a string with this paragraph and remove the stop-words
+    b. Remove all the punctuations in the given text
+    c. Perform stemming/ convert each token to its root form in the given text
+    d. Perform lemmatization on the given text
+    e. Write a program that prints the number of total words and the number of total unique words in this paragraph 
+    f. Which word has the most frequency? (write a program for this) 
+    g. Analyze the types of words occurring before and after numbers.  Provide a word cloud of the top-20 common terms appearing before and after the number
+    h. Generate the POS tagging and NER for the above paragraph
+
+2. Use NLTK library, Spacy, genism (topic modelling) and transformer and Apply these libraries to remove the stop-words. What is the most frequent word now?
+
+3. Find the minimum number of operations required to convert HONDA to HYUNDAI.

@@ -1,0 +1,27 @@
+1. write a program that prints the no of total words and no. of total uique words in a paragraph
+
+2. which words has most frequency
+
+3. extract all digits from a string
+
+
+4. Extract all words starting with specific letter
+
+5. extract all email addresses from the string
+
+6. extract all phonee numbers
+
+7. extract all word starting with capital letter
+
+8. validate ph.no with 10 digits
+
+9. dd-mm-yyyy date
+
+10. split a string using multiple delimiter
+
+11. Validate a password which should havee:
+- atleeast 8 char
+- 1 uppercase (atleast)
+- 1 lowercase (atleast)
+- 1 digit (atleast)
+- max char 15

@@ -1,0 +1,16 @@
+Data for RegEx testing in 2025.
+Contact us at support@example.com or
+admin.office@corp-tech.net for help.
+The quick brown fox fox jumps over the the lazy dog.
+Total cost is $150.75, but the discount code 2025-
+SAVE-10 brings it down.
+Check these repeated repeated patterns patterns in
+2025.
+My phone number is 9943638539 and my zip is 90210.
+Invalid email: test@@gmail..com and valid:
+user_name.123@sub.domain.org
+Unique words: pineapple, xylophone, quartz, and
+labyrinth.
+Repeated words here: yes yes, no no, maybe maybe.
+Numbers: 123, 4567, 89012, 10.5, 99.99, and -50.
+Date: 2025-12-16 or 16/12/2025.

@@ -1,0 +1,17 @@
+1. Write a Python program to perform word tokenization on a paragraph that contains numbers, email IDs, and URLs. Observe how simple split() fails and explain which tokens are incorrectly formed.
+2. Using regular expressions, tokenize a sentence that includes hyphenated words (e.g., “state-of-the-art”, “well-known”). Modify the regex so that hyphenated words are treated as a single token.      
+3. Apply NLTK sentence tokenization on a paragraph containing abbreviations such as “Dr.”, “Mr.”, and “e.g.”. Analyze whe ther the tokenizer incorrectly splits sentences and justify the behavior.5465/
+4. Using spaCy, extract tokens from a paragraph and separate them into three lists: alphabetic tokens, numeric tokens, and punctuation symbols.
+5. Use a BERT tokenizer to tokenize a sentence containing rare or invented words. Identify which tokens are broken into subwords.
+6. Using NLTK stopwords, compare the number of tokens before and after stopword removal for a long paragraph. Compute and print the percentage reduction in tokens.
+7. Using spaCy, remove stopwords and punctuation from a paragraph and then reconstruct the cleaned sentence as a single string instead of a list.
+8. the rule-based stemmer to remove suffixes only if the remaining word length is at least three chModify characters. Test it on short words and explain the improvement.
+9. Compare the output of Porter Stemmer and Snowball Stemmer on a list of technical words (e.g., “classification”, “classifier”, “classify”). Comment on which stemmer produces more meaningful stems.
+10. Apply stemming on a mixed-language word list (English and non-English words). Observe and explain the limitations of English stemmers.
+11. Use the RSLP stemmer on Portuguese text and compare its output with an English stemmer applied to the same text. Explain why language-specific stemmers are important.
+12. Perform lemmatization using WordNet on a paragraph and count how many words remain unchanged after lemmatization. Interpret the result.
+13. Apply POS-based lemmatization and compare the output with lemmatization without POS tags on the same sentence. Highlight at least three words where the results differ.
+14. Using spaCy lemmatization, process a paragraph and group words by their lemmas (e.g., “run”, “running”, “ran” → “run”). Display the groups.
+15. Design a small pipeline that performs tokenization, stopword removal, and lemmatization in sequence, and apply it to a news article paragraph. Print the output after each stage.
+16. Compare the outputs of NLTK and spaCy tokenizers on the same complex sentence and list at least three differences in token boundaries.
+17. Write a program to identify words that change meaning after stemming but not after lemmatization. Test it on at least five example words.

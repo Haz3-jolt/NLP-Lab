@@ -1,0 +1,7 @@
+Activity 2:
+Use Law Stack Exchange data. The first step for you is downloading the related files from the
+Internet Archive: https://archive.org/download/stackexchange
+Step 1: Use the PostParser code provided to read the question and answer posts. Focus on the questions’ body only (not the titles).
+Step 2: For these tags, Create a word cloud for the top-30 common tokens after removing stop words. In your report, discuss patterns you see in the common tokens.
+Step 3: Repeat Step 2 but use NLTK Porter stemmer before creating your word cloud. Discuss the differences between your results in this step and the previous one.
+Step 4: Repeat Step 2 but do not remove stop words. Generate a word distribution diagram (Rank vs. Probability) for each question tag (consider all tokens). Does the distribution follow Zipf’s law? Discuss your answer in your solution.

@@ -1,0 +1,15 @@
+
+Activity 4:
+The following Lab activity was given to students for unit 1:
+ 
+The objective of this task is to help students understand vocabulary construction, tokenization, and
+language specific characteristics through a comparative NLP exercise.
+ 
+Use any dataset given in this site https://zilliz.com/learn/popular-datasets-for-natural-language processing.(Webpage not found) https://www.gutenberg.org/cache/epub/2591/pg2591.txt (Copy any one of the available stories from this link directly and do the further processing) Using any suitable NLP algorithm or technique, students must preprocess the text and build a vocabulary model for the English version of the story.
+ 
+Subsequently, students must translate the same English text into any Indian regional language (such as Tamil, Telugu, Hindi, Malayalam, Kannada, etc.) using Google Translate or an equivalent machine translation tool. The translated text must then undergo the same preprocessing and vocabulary-building algorithm used for English. The task requires students to analyze and compare the vocabulary characteristics of both languages, focusing on aspects such as vocabulary size, word frequency distribution, and the effect of morphology and translation on lexical diversity.
+ 
+Task Requirements (What Students Must Do)
+Students must clearly mention the fictional text chosen, justify the algorithm used for vocabulary construction (such as Bag-of-Words, TF, TF-IDF, frequency-based vocabulary, or subword-based methods like BPE), and describe the preprocessing pipeline including tokenization, normalization, stop-word removal, and optional stemming or lemmatization. The same algorithm and preprocessing logic must be consistently applied to both English and the translated regional language text.
+ 
+In addition, each student (one for English text and another for regional language text) must create a 2–3 minute screen-recorded video demonstrating the task. The video should briefly explain the problem objective, dataset selection, algorithm used, key preprocessing steps, and final outputs (such as vocabulary size and sample word distributions). Students must present quantitative results (vocabulary size, top frequent words, frequency plots) and a comparative discussion explaining observed differences between the two languages. The video must be uploaded to Google Drive, and the shareable link should be included in the final submission document.

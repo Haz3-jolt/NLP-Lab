@@ -1,0 +1,6 @@
+Problem 1: Word2Vec Semantic Similarity
+Create a small text corpus related to artificial intelligence and train a Word2Vec model using the Skip-Gram approach. Extract the vector representation of a given word and compute the   top five most similar words. Observe whether semantically related words appear closer in the embedding space.
+Problem 2: Using Pretrained GloVe Embeddings
+Load pretrained GloVe embeddings and retrieve vectors for selected words such as “learning,” “education,” and “knowledge.” Compute cosine similarity between pairs of words and analyze which pairs show stronger semantic similarity based on the similarity score.
+Problem 3: FastText and Out-of-Vocabulary Words
+Train a FastText model on a small corpus and generate embeddings for both seen and unseen words. Compare how FastText produces meaningful vectors for unseen words due to its character n-gram representation, unlike Word2Vec.

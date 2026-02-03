@@ -1,0 +1,16 @@
+Activity 3:
+Consider the Posts_law.xml file from the Law stack exchange (as mentioned in Activity 2).
+ 
+Question 1: Finding Similar Questions
+On Stack Exchanges, questions can have duplicates, meaning that there is an almost identical question already asked before. The first column is the question id for a target question, and the other columns are the ids of similar questions. Our goal is to use fastText embedding to find the most similar question for a given question. FastText is an n-gram embedding model, providing embeddings for words.
+ 
+To get the embedding for a post, you can simply average the embeddings of its words. This code is   provided for you in the file “Finding Similar Questions.ipynb”. You will train a skip-gram fastText  model with your parameters of choice. You will train the model once all the questions (both title and body) and answer.
+ 
+Save your model by modifying the existing code so that re-using it is easy for you. After your model is
+trained, for each question in the test set, find the most similar question. You will do this experiment twice, with the same model, once just using the titles, and another time using just the bodies.
+ 
+After finding similar questions, you will calculate the average P@1 value. P@1 is 1 for a test question if its most similar question is identified correctly, otherwise is 0. Note that some questions might have more than one correct similar question; any of them detected as similar will lead to P@1 of 1. Discuss your results based on P@1 values, and describe if using titles and bodies provided different or similar results.
+ 
+Question 2: What are the differences between Skipgram and Continuous bag of words approaches? Describe the advantages and disadvantages of each.
+
+

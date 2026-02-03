@@ -1,0 +1,26 @@
+Mini-Project Title - Regex-Based Text Analyser and Information Extractor
+
+Problem Statement
+In real-world NLP applications, raw text often contains unstructured information such as emails, phone numbers, dates, URLs, extra spaces, and repeated words. Before applying advanced NLP models, this data must be cleaned and structured. The objective of this mini-project is to design and implement a Python-based text analyzer using Regular Expressions that can automatically clean text and extract key information from it.
+
+Functional Requirements
+The system should:
+Accept a paragraph of text from the user
+Remove extra spaces and unwanted symbols
+Extract email IDs
+Extract mobile numbers
+Extract dates in DD/MM/YYYY format
+Extract URLs
+Detect repeated consecutive words
+Mask email usernames for privacy
+
+Output Display Format:
+
+ANALYSIS REPORT
+Cleaned Text:
+Emails Found:
+Masked Emails:
+Mobile Numbers:
+Dates:
+URLs:
+Repeated Words:
